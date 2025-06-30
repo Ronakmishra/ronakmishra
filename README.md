@@ -13,7 +13,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ronakmishra&label=Profile%20views&color=0e75b6&style=flat" alt="ronakmishra" /> </p>
 
 - 🌱 I’m currently exploring Apache Airflow for workflow orchestration in Data Engineering and expanding my skills in Analytics using tools like Snowflake and Tableau.
-- 👨‍🎓 Pursuing a Master's in Information Systems at Northeastern University (GPA: 3.63/4.0).
+- 👨‍🎓 Pursuing a Master's in Information Systems at Northeastern University .
 - 🚀 Skills:
   - **Data Engineering:** Apache Airflow, Talend, Azure Data Factory, Snowflake, AWS S3/EC2/EMR.
   - **Analytics & Visualization:** Tableau, Power BI, Alteryx, Python (Pandas, NumPy, Matplotlib), SQL.
