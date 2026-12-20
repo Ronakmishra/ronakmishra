@@ -3,7 +3,7 @@
 
 
 <h1 align="center">Hi, I'm Ronak Mishra! 👋</h1>
-<h3 align="center">Data Engineer & Analyst | Exploring Advanced Data Engineering and Analytics Solutions</h3>
+<h3 align="center">AI Engineer | Building and Deploying AI Solutions for Enterprise Clients</h3>
 
 
 <img align="right" alt="Coding" width="300" src="https://private-user-images.githubusercontent.com/74038190/271839856-3b4607a1-1cc6-41f1-926f-892ae880e7a5.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzQ4NjQ1MDIsIm5iZiI6MTczNDg2NDIwMiwicGF0aCI6Ii83NDAzODE5MC8yNzE4Mzk4NTYtM2I0NjA3YTEtMWNjNi00MWYxLTkyNmYtODkyYWU4ODBlN2E1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjIyVDEwNDMyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA3NTU4MGYwMjlhMGE2Y2RkMmMyYjk4NDQ3Mzc5Njk2Nzk2MjUxOWRhNThmMmRhMWFlZjg2ZDQzZDM3M2JkNjEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.0v6jOxv8O5-vRkWhpYqDmsUvoBFab-eLp8Gviv9si54">
@@ -12,18 +12,21 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ronakmishra&label=Profile%20views&color=0e75b6&style=flat" alt="ronakmishra" /> </p>
 
-- 🌱 I’m currently exploring Apache Airflow for workflow orchestration in Data Engineering and expanding my skills in Analytics using tools like Snowflake and Tableau.
-- 👨‍🎓 Pursuing a Master's in Information Systems at Northeastern University .
+- 💼 AI Engineer at [Pragma Edge](https://www.pragmaedge.com/), an IBM Platinum Partner, building and deploying AI solutions for enterprise clients.
+- 🌱 Background in data engineering and analytics across consulting, healthcare, and insurance, and always exploring what's next in AI.
+- 👨‍🎓 Master's in Information Systems from Northeastern University.
 - 🚀 Skills:
-  - **Data Engineering:** Apache Airflow, Talend, Azure Data Factory, Snowflake, AWS S3/EC2/EMR.
-  - **Analytics & Visualization:** Tableau, Power BI, Alteryx, Python (Pandas, NumPy, Matplotlib), SQL.
-  - **Machine Learning & NLP:** Regression, Classification, Clustering, RNNs, XGBoost, LangChain.
+  - **Artificial Intelligence:** Generative AI, Agentic AI, RAG, LLM Evaluation, Machine Learning.
+  - **AI Platforms & Frameworks:** LangChain, LangGraph, OpenAI, Anthropic, AWS Bedrock, Azure OpenAI, IBM watsonx, Hugging Face.
+  - **Data Engineering:** Apache Airflow, Spark, Snowflake, dbt, AWS, Azure.
+  - **Analytics & Visualization:** Power BI, Tableau, Python, SQL.
+  - **Enterprise Integration:** APIs, Authentication & SSO, CI/CD, Docker.
 - 💻 Notable Projects:
-  - **Data Pipeline for Spotify:** Automated ETL pipeline with Apache Airflow and Spark; Snowflake & AWS for cloud-native scalability.
-  - **End-to-End ML Pipeline:** Prediction system for student scores using Flask, AWS Elastic Beanstalk, and CI/CD pipelines.
-  - **Data Warehouse Design:** Multi-source data profiling, ETL in Talend, and interactive dashboards in Power BI/Tableau.
-  - **LLM SQL End-to-End Project:** NLP-driven SQL query system using Google Palm LLM and LangChain, reducing query resolution time by 60%.
-  - **Multilingual Chatbot:** RNN-based chatbot with custom embeddings, ensuring semantic coherence and mitigating contextual biases.
+  - **PolicyDesk:** Self-correcting HR policy agent that grades evidence, rewrites weak queries, and cites its sources.
+  - **FleetLens:** Text-to-SQL agent on a legacy SQL Server, with least-privilege access and a full audit trail.
+  - **[Financial Document Summarization with RAG](https://github.com/Ronakmishra/Financial_Document_Summarization_through_RAG):** Chatbot that summarizes 10-K and 10-Q filings.
+  - **[Data Quality Pipeline](https://github.com/Ronakmishra/Data_Quality_pipeline):** Event-driven AWS pipeline with Glue Data Quality, Step Functions, and Redshift.
+- 🌐 Portfolio: [ronakmishra.com](https://www.ronakmishra.com/)
 - 📫 How to reach me: **ronak.mishra404@gmail.com**
 - 🌐 LinkedIn: [linkedin.com/in/ronak-mishra404](https://linkedin.com/in/ronak-mishra404)
 
@@ -51,6 +54,11 @@
 # 💻 Languages and Tools
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) 
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) 
 ![SQL](https://img.shields.io/badge/SQL-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
 ![Tableau](https://img.shields.io/badge/Tableau-%23E97627.svg?style=for-the-badge&logo=Tableau&logoColor=white) 
 ![PowerBI](https://img.shields.io/badge/PowerBI-%23F2C811.svg?style=for-the-badge&logo=PowerBI&logoColor=black) 
@@ -62,15 +70,3 @@
 ![Talend](https://img.shields.io/badge/Talend-%23FF6D01.svg?style=for-the-badge&logo=talend&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=ronakmishra&theme=react&hide_border=true" alt="GitHub Streak" />
-  </a>
-</p>
