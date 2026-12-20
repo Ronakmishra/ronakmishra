@@ -12,7 +12,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ronakmishra&label=Profile%20views&color=0e75b6&style=flat" alt="ronakmishra" /> </p>
 
-- 💼 AI Engineer at [Pragma Edge](https://www.pragmaedge.com/), an IBM Platinum Partner, driving AI initiatives end to end, from shaping the solution with stakeholders to scaling it in production.
+- 💼 AI Engineer at [Pragma Edge](https://www.pragmaedge.com/), driving AI initiatives end to end, from shaping the solution with stakeholders to scaling it in production.
 - 🌱 Background in data engineering and analytics across consulting, healthcare, and insurance, and always exploring what's next in AI.
 - 👨‍🎓 Master's in Information Systems from Northeastern University.
 - 🚀 Skills:
